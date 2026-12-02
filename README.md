@@ -3,6 +3,11 @@
 **Proyecto semestral de Data Science · Grupo 6**  
 Universidad Diego Portales (UDP) · Segundo semestre de 2026
 
+## Dashboard interactivo
+
+[**Acceder al dashboard interactivo**](https://crissd1.github.io/ProyectoDataScience/Dashboard_Grupo6.html)
+
+
 ## 1. Descripción del proyecto
 
 Este proyecto estudia la relación entre las características sociodemográficas, territoriales y administrativas de los egresos hospitalarios de mujeres por patologías mamarias en Chile durante 2025 y su clasificación como oncológicos o no oncológicos.

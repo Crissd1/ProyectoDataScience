@@ -170,10 +170,6 @@ El notebook contiene el código de procesamiento, análisis, modelamiento y gene
 - Las tasas de egresos hospitalarios no representan incidencia ni prevalencia de cáncer de mama.
 - Las asociaciones estadísticas y la importancia de las variables no permiten establecer causalidad.
 
-Por tratarse de información de salud, los archivos originales y los resultados detallados solo deben distribuirse cuando sus condiciones de uso lo permitan. Antes de hacer público el repositorio, se debe revisar la presencia de registros individuales en las salidas del notebook y de combinaciones con conteos pequeños en los datos internos del HTML, además de aplicar las medidas de agregación que correspondan. No basta con ocultar estos conteos visualmente si permanecen en el código fuente del dashboard.
-
-El proyecto es académico y no debe utilizarse para tomar decisiones clínicas. Durante el semestre, el repositorio debe mantenerse privado y compartirse con el profesor y los ayudantes, de acuerdo con las indicaciones de la asignatura. Su publicación posterior está sujeta a las restricciones de los datos utilizados.
-
 ## 9. Integrantes
 
 Grupo 6 – Data Science, sección 01, Universidad Diego Portales.
